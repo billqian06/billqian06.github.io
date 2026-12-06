@@ -14,7 +14,7 @@ profile:
 news: false  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
-cv_pdf: bqian_cv.pdf # CV link under the bio opens this file in assets/pdf/
+cv_pdf: cv-120626-web.pdf # CV link under the bio opens this file in assets/pdf/
 ---
 Hi, I am a fourth-year Ph.D. candidate in the Department of Computer Science at Rice University.
 
